@@ -1,33 +1,12 @@
 ---
-title: "AI-Driven Agricultural Pest Detection"
-excerpt: "[![AI-Driven Agricultural Pest Detection](https://img.youtube.com/vi/weXwBT29_oo/maxresdefault.jpg)](https://www.youtube.com/watch?v=weXwBT29_oo) (click to play)"
+title: "Dog Motion-Capture for Robot Training"
+excerpt: <img width="4096" height="3072" alt="IMG_20261130_101931 (1)" src="https://github.com/user-attachments/assets/6b3e4484-8bea-49cd-9079-01dbe971f393" />
 collection: portfolio
 ---
 
-**MothEye: AI-Robotic Pest Detection**
-[![AI-Driven Agricultural Pest Detection](https://img.youtube.com/vi/weXwBT29_oo/maxresdefault.jpg)](https://www.youtube.com/watch?v=weXwBT29_oo) (click to play)
 
-MothEye is a robotic vision system designed to rapidly detect diamondback moth (DBM) infestations in commercial brassica transplant shipments. Current inspections rely on manual sampling, making it difficult to thoroughly screen the thousands of plants transported into agricultural regions.
+# Dog Motion-Capture
 
-We developed a robotic inspection platform that combines automated camera motion, computer vision, and AI-based pest detection. A robotic arm moves a multi-camera array around brassica plants, capturing consistent views that are automatically processed to distinguish infested from healthy plants. The approach is designed to eventually inspect transplant trays directly on delivery trucks—without unloading them.
+I led a one-day dog motion-capture experiment to collect training data for our spined quadruped robot. I secured IACUC approval, wrote the experimental procedures, coordinated the team, and directed testing. With no prior experience collecting this type of data and only one day with the dog and trainer, extensive preparation and practice runs were essential to making this single opportunity a success.
 
-
-<img width="1051" height="1666" alt="Artboard 3_1" src="https://github.com/user-attachments/assets/8c149496-7b8f-4a74-8fb0-c8db26bf2c5c" />
-
-**From Robot Motion to AI Detection**
-
-For our proof-of-concept, we used a robotic arm to automatically collect video of both DBM-infested and uninfested plants. The repeatable robot trajectories provided consistent imaging conditions while reducing variability introduced by manual data collection. Video frames were extracted and labeled to create a training dataset for a YOLO-based vision model.
-
-The prototype identified DBM infestation across 14 plants in just 10 seconds with 98.7% classification accuracy, demonstrating the potential for robotics and AI to dramatically increase the speed and coverage of agricultural pest inspection.
-
-
-
-<img width="1051" height="1262" alt="Artboard 4" src="https://github.com/user-attachments/assets/38142a0b-fdf3-42a8-a913-f66b8036ad05" />
-
-
-**Scaling to Real-World Inspection**
-
-
-The next-generation system, MothEye, expands this concept into a mobile robotic platform capable of inspecting stacked transplant trays directly inside shipping trucks. Thin camera probes capture plants from multiple viewpoints, while a multi-view AI architecture fuses information across cameras to improve detection under occlusion and other challenging conditions.
-
-The long-term goal is a field-ready system capable of inspecting one tray in approximately 10 seconds, dramatically increasing inspection coverage while maintaining high detection accuracy and avoiding damage to the plants.
+During testing, the adhesive-backed Velcro securing markers to the dog's suit began to detach under dynamic motion. We quickly adapted by stitching the Velcro onto the suit, resumed testing, and collected all required data ahead of schedule. The resulting high-quality dataset has since helped train our robot, connecting canine motion with robotic locomotion.
