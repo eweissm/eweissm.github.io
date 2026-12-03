@@ -11,8 +11,5 @@ I led a one-day dog motion-capture experiment to collect training data for our s
 
 During testing, the adhesive-backed Velcro securing markers to the dog's suit began to detach under dynamic motion. We quickly adapted by stitching the Velcro onto the suit, resumed testing, and collected all required data ahead of schedule. The resulting high-quality dataset has since helped train our robot, connecting canine motion with robotic locomotion.
 
-<video src=["./path/to/your-video.mp4](https://github.com/user-attachments/assets/c753049a-bb24-492a-b3a5-29338a081d57)" controls width="640"></video>
 
-
-
-
+<video src="https://github.com/user-attachments/assets/c753049a-bb24-492a-b3a5-29338a081d57" controls width="640"></video>
