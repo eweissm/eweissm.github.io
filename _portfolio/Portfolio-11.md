@@ -1,7 +1,3 @@
-
-
-https://github.com/user-attachments/assets/b3263f3a-5bf5-4ab2-a82f-0e5e017d62c1
-
 ---
 title: "Dog Motion-Capture for Robot Training"
 excerpt: <img width="4096" height="3072" alt="IMG_20261130_101931 (1)" src="https://github.com/user-attachments/assets/6b3e4484-8bea-49cd-9079-01dbe971f393" />
